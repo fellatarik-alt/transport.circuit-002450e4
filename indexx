@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0; url=https://ttaopti.ai.studio/">
+    <title>Redirection vers TransportOptim...</title>
+    <script type="text/javascript">
+        window.location.replace("https://ttaopti.ai.studio/");
+    </script>
+</head>
+<body>
+    <p>Vous allez être redirigé vers la nouvelle application. Si rien ne se passe, <a href="https://ttaopti.ai.studio/">cliquez ici</a>.</p>
+</body>
+</html>
